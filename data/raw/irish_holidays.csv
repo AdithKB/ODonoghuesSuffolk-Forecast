@@ -39,3 +39,13 @@ date,bank_holiday_flag,holiday_name
 2026-10-26,1,October Bank Holiday
 2026-12-25,1,Christmas Day
 2026-12-26,1,Saint Stephen's Day
+2027-01-01,1,New Year's Day
+2027-02-01,1,Saint Brigid's Day
+2027-03-17,1,Saint Patrick's Day
+2027-03-29,1,Easter Monday
+2027-05-03,1,May Bank Holiday
+2027-06-07,1,June Bank Holiday
+2027-08-02,1,August Bank Holiday
+2027-10-25,1,October Bank Holiday
+2027-12-25,1,Christmas Day
+2027-12-26,1,Saint Stephen's Day
